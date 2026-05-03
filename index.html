@@ -727,6 +727,57 @@
     font-weight: 500;
   }
 
+  /* ========== MAP ========== */
+  .hotel-map {
+    margin-top: 4px;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--paper-shadow);
+    box-shadow: 0 4px 12px rgba(42, 34, 28, 0.06);
+    background: var(--paper-2);
+  }
+
+  .hotel-map iframe {
+    width: 100%;
+    height: 320px;
+    border: 0;
+    display: block;
+  }
+
+  .spot-map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    padding: 6px 12px;
+    background: var(--paper-2);
+    border: 1px solid var(--paper-shadow);
+    border-radius: 2px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--ink-soft);
+    text-decoration: none;
+    transition: all 0.2s;
+    position: relative;
+    z-index: 1;
+  }
+
+  .spot-map-link:hover {
+    background: var(--vermillion);
+    color: var(--paper);
+    border-color: var(--vermillion);
+  }
+
+  .spot-map-link::after {
+    content: '→';
+    margin-left: 2px;
+    transition: transform 0.2s;
+  }
+
+  .spot-map-link:hover::after { transform: translateX(2px); }
+
   /* ========== FOOTER ========== */
   .footer {
     margin-top: 100px;
@@ -837,6 +888,13 @@
           <div class="l">ACCESS</div>
           <div class="v">西那須野塩原ICより約25分</div>
         </div>
+      </div>
+      <div class="hotel-map">
+        <iframe
+          src="https://maps.google.com/maps?q=%E5%A4%A7%E6%B1%9F%E6%88%B8%E6%B8%A9%E6%B3%89%E7%89%A9%E8%AA%9E%20%E3%82%8F%E3%82%93%E3%82%8F%E3%82%93%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F&hl=ja&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="大江戸温泉物語 わんわんリゾート 那須塩原 地図"></iframe>
       </div>
     </div>
   </section>
@@ -1069,6 +1127,7 @@
           森に囲まれた隠れ家カフェ。ドッグラン併設、カフェ利用で無料。焚き火を眺めながらこだわりカレーとコーヒー。プランAの主役。
         </p>
         <div class="spot-meta">10:00–17:00 ／ 木曜定休</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0%E3%82%AB%E3%83%95%E3%82%A7%20%E3%81%9F%E3%81%8D%E7%81%AB%20%E9%82%A3%E9%A0%88" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1080,6 +1139,7 @@
           お宿から徒歩圏内、塩原温泉郷の川沿いテラス。レモンチーズケーキといちごバタートーストランチが看板。プランBの主役。
         </p>
         <div class="spot-meta">9:00–16:30 ／ 木金定休 ※GW営業要確認</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=SUZU%E3%81%AE%E6%A3%AEcafe%20%E5%A1%A9%E5%8E%9F" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1091,6 +1151,7 @@
           お宿の目と鼻の先。塩原温泉郷を象徴する朱色の吊橋。新緑の渓谷美と渓流の音が心地よい。犬と一緒の絶好の写真スポット。
         </p>
         <div class="spot-meta">24時間 ／ 無料 ／ 駐車場あり</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E3%81%AE%E5%90%8A%E6%A9%8B%20%E5%A1%A9%E5%8E%9F%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1102,6 +1163,7 @@
           紅の吊橋と並ぶ塩原の名所。少し階段を下りるが、迫力ある滝と吊橋の景色が圧巻。プランB午前の散歩におすすめ。
         </p>
         <div class="spot-meta">24時間 ／ 無料 ／ 雨天後はぬかるみ注意</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%9E%E9%A1%A7%E3%81%AE%E5%90%8A%E6%A9%8B%20%E5%A1%A9%E5%8E%9F" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1113,6 +1175,7 @@
           犬OK、室内席もOK。ドッグラン併設で犬用ステーキメニューあり。きのこオムライスが人気。たき火の代替候補。
         </p>
         <div class="spot-meta">11:00–16:00 ／ 火水定休</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=Cafe%20Peache%20%E9%82%A3%E9%A0%88" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1124,6 +1187,7 @@
           最近オープンの北欧風カフェ＆ドッグラン。広々グラウンドと展望デッキ、那須連山ビュー。プランAの予備候補に。
         </p>
         <div class="spot-meta">10:00–17:00 ／ カフェ＆ショップ併設</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=DogDeckGarden%20%E9%82%A3%E9%A0%88" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1135,6 +1199,7 @@
           フードコート型の複合施設。フレンチ・タイ・ラーメン・パン屋など多彩。屋外こたつ席もあり。お土産購入にも便利。
         </p>
         <div class="spot-meta">9:00–23:00 ／ 那須エリア</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E9%A0%88%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8" target="_blank" rel="noopener">MAP</a>
       </div>
 
       <div class="spot-card">
@@ -1146,6 +1211,7 @@
           ドッグランの中で人も食事するユニーク店。芝生も川もあり、犬大満足。プランAの予備、または2日目のランチにも◎。
         </p>
         <div class="spot-meta">10:00–17:00 ／ 那須湯本</div>
+        <a class="spot-map-link" href="https://www.google.com/maps/search/?api=1&query=le%20chien%20heureux%20%E9%82%A3%E9%A0%88" target="_blank" rel="noopener">MAP</a>
       </div>
 
     </div>
